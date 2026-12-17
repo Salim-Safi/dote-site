@@ -1,0 +1,18 @@
+:root { --page: #F3F6FA; --encre: #152033; --douce: #4F5D72; --accent: #2F62D6; --carte: #FFFFFF; --trait: #DCE3EC; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--encre); font: 17px/1.6 "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: 40px 20px 64px; }
+header { display: flex; align-items: center; gap: 14px; margin-bottom: 36px; }
+header img { width: 52px; height: 52px; border-radius: 13px; }
+header .nom { color: var(--encre); font-weight: 800; font-size: 22px; text-decoration: none; margin-right: auto; }
+header .langue { font-size: 15px; }
+h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; text-wrap: balance; }
+h2 { font-size: 20px; margin: 36px 0 8px; }
+p { margin: 0 0 12px; }
+ul { padding-left: 22px; margin: 0 0 12px; }
+li { margin-bottom: 6px; }
+a { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.douce { color: var(--douce); font-size: 15px; }
+.resume { background: var(--carte); border: 1px solid var(--trait); border-radius: 20px; padding: 18px 20px 8px; margin: 24px 0; }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--trait); font-size: 15px; color: var(--douce); display: flex; flex-wrap: wrap; gap: 4px 18px; }
